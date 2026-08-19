@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "ArchaeoSun: sun positioning in Blender for ancient epochs (BC/AD)"
+abstract: "ArchaeoSun is a Blender add-on that positions and animates the Sun lamp for any historical or prehistoric epoch, including BC dates, which the add-on bundled with Blender does not accept. Sample days are defined astronomically (equinoxes and solstices computed on the true solar longitude) and hours are in local apparent solar time, which makes the proleptic calendar and Delta T irrelevant by construction; the obliquity of the ecliptic follows the Laskar (1986) series. It computes epoch sunrise and sunset azimuths on the site's own DEM horizon profile, converts a structural azimuth into the indicated declination, and exports the day table as CSV."
+authors:
+  - family-names: "Malinconico"
+    given-names: "Roberto"
+    email: "robertomalinconico@gmail.com"
+    affiliation: "Universita degli Studi di Bari Aldo Moro"
+version: 1.6.0
+date-released: 2026-08-19
+license: GPL-3.0-or-later
+# Togliere il commento alla riga doi dopo il rilascio Zenodo (passo 8).
+repository-code: "https://github.com/robertomalinconico/archaeosun"
+url: "https://github.com/robertomalinconico/archaeosun"
+# doi: "10.5281/zenodo.XXXXXXX"
+keywords:
+  - blender
+  - archaeoastronomy
+  - archaeology
+  - solar-analysis
+  - digital-reconstruction
+  - horizon-profile
+  - declination

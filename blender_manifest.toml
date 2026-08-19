@@ -1,0 +1,24 @@
+# NOTA PACKAGING: questo manifest serve per la piattaforma Extensions
+# (extensions.blender.org, Blender 4.2+). Per quel canale il pacchetto deve
+# essere uno ZIP con questo file in radice e il codice rinominato __init__.py:
+#   mkdir archaeosun_ext && cp blender_manifest.toml archaeosun_ext/
+#   cp archaeosun.py archaeosun_ext/__init__.py && cd archaeosun_ext && zip -r ../archaeosun-1.6.0.zip .
+# La distribuzione attuale (GitHub + "Install from Disk" del singolo .py,
+# Blender 4.0+) NON usa questo file.
+schema_version = "1.0.0"
+
+id = "archaeosun"
+version = "1.6.0"
+name = "ArchaeoSun"
+tagline = "Sun positioning for ancient epochs (BC/AD)"
+website = "https://github.com/robertomalinconico/archaeosun"
+maintainer = "Roberto Malinconico <robertomalinconico@gmail.com>"
+type = "add-on"
+tags = ["Lighting", "Scene"]
+# 4.2.0 e' il minimo della piattaforma Extensions; il .py installato da disco
+# funziona da Blender 4.0 (bl_info), testato fino alla serie 5.x.
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Import/export of horizon profiles and day tables (CSV)"
